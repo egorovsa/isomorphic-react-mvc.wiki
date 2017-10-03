@@ -19,3 +19,17 @@ export class ShopController extends AppController {
     }
 }
 ```
+
+If you need some custom routing just use 
+`src/ts/config/routes.ts`
+when you could set your some route to any controller and action
+
+```
+const routes = [
+	{
+		path: '/foo/bar',
+		controller: 'foo',
+		action: 'bar'
+	}
+];
+```
